@@ -1,0 +1,26 @@
+{
+    "parameterSets": {
+        "design default values": {
+            "$fn": "48",
+            "board_clearance": "0.6",
+            "case_view": "assembly",
+            "eps": "0.01",
+            "explode": "0",
+            "floor_thickness": "2.4",
+            "grille_diameter": "35",
+            "grille_hole": "2.6",
+            "grille_pitch": "4",
+            "lid_thickness": "2",
+            "lip_clearance": "0.3",
+            "lip_height": "2",
+            "pi_pcb": "[56, 85, 1.6]",
+            "pi_z": "3",
+            "screen_gap": "30",
+            "screen_holes": "[[5.575, 2.55], [53.575, 2.67], [5.575, 92.56], [53.575, 92.68]]",
+            "speaker_space": "9",
+            "tft_pcb": "[59.15, 94.84]",
+            "wall": "2.4"
+        }
+    },
+    "fileFormatVersion": "1"
+}

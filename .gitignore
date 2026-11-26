@@ -1,0 +1,5 @@
+/outputs/
+/tmp/
+/stl/*
+!/stl/rpi3b-case-lid.stl
+!/stl/rpi3b-case-bottom.stl
